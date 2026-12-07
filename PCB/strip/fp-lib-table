@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "turn-trap-fp")(type "KiCad")(uri "${KIPRJMOD}/lib/turn-trap.pretty")(options "")(descr "Turn&Trap footprints"))
+)

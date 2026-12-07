@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "turn-trap-sym")(type "KiCad")(uri "${KIPRJMOD}/lib/turn-trap.kicad_sym")(options "")(descr "Turn&Trap parts"))
+)
